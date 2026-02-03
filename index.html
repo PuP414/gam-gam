@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard | 500 Staff</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-users-cog"></i> Employee Interactive Dashboard</h1>
+            <p>ระบบวิเคราะห์ข้อมูลพนักงาน (Staff_1 - Staff_500)</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>จำนวนพนักงาน</h3>
+                <p id="totalEmployees">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>เงินเดือนเฉลี่ย</h3>
+                <p id="avgSalary">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>คะแนนเฉลี่ย</h3>
+                <p id="avgScore">0</p>
+            </div>
+        </div>
+
+        <div class="table-section">
+            <div class="table-controls">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="ค้นหาชื่อพนักงาน (เช่น Staff_50)...">
+                </div>
+                <select id="deptFilter">
+                    <option value="all">ทุกแผนก</option>
+                    <option value="Sales">Sales</option>
+                    <option value="Marketing">Marketing</option>
+                    <option value="IT">IT</option>
+                    <option value="Finance">Finance</option>
+                    <option value="HR">HR</option>
+                </select>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>ชื่อพนักงาน</th>
+                            <th>อายุ</th>
+                            <th>แผนก</th>
+                            <th>เงินเดือน (THB)</th>
+                            <th>คะแนน</th>
+                            <th>วันที่เริ่มงาน</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        </tbody>
+                </table>
+            </div>
+
+            <div class="pagination">
+                <button id="prevBtn" class="page-btn"><i class="fas fa-chevron-left"></i> ก่อนหน้า</button>
+                <div class="page-numbers" id="pageInfo">หน้า 1 จาก 34</div>
+                <button id="nextBtn" class="page-btn">ถัดไป <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
